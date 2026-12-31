@@ -1,0 +1,1 @@
+Assignment 3: Explain how string matching algorithms help to detect plagiarism in student assignments. Discuss at least two algorithms and give one real life example.

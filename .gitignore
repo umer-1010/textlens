@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+.spyproject/
+~$*
+# files made by running the program or the benchmark
+results/
+/report.html
+/report.pdf

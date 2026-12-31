@@ -1,0 +1,6 @@
+String matching means finding every place where a pattern of length m appears inside a text of length n.
+The naive method tries every shift of the pattern and compares the characters one by one from left to right.
+The Knuth Morris Pratt algorithm builds a failure function so that the text pointer never moves backwards during the search.
+The Boyer Moore algorithm compares the pattern from right to left and it can skip large parts of the text after a mismatch.
+A hash function converts a block of characters into a number, and two blocks with different numbers can never be the same.
+Rabin and Karp used a rolling hash, which means the next window is computed from the previous one in constant time.

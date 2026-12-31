@@ -1,0 +1,4 @@
+A hash table stores keys in slots chosen by a hash function.
+A collision happens when two keys go to the same slot.
+Chaining and open addressing are two common ways to handle a collision.
+Rabin Karp uses the same hashing idea to search for a pattern in a text.

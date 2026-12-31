@@ -1,0 +1,13 @@
+Explain how string matching algorithms help to detect plagiarism in student assignments.
+
+Plagiarism checking is a practical use of the topics we study in algorithms. A checker breaks my assignment into small pieces and then looks for each piece in other documents.
+
+The Knuth Morris Pratt algorithm builds a failure function so that the text pointer never moves backwards during the search. This gives a guarantee on the running time even when the text is very repetitive.
+
+Boyer Moore algorithm compares pattern from right to left and can skip large parts of text after mismatch. In my own test this made searching a long sentence much faster.
+
+As one article puts it, "A similarity tool does not decide who cheated; it only shows the teacher which parts need a closer look." [1]
+
+A small program repeats one idea: check the window move the window check the window move the window check the window move the window until the end.
+
+For a real life example, a teacher can put all class files in one folder and see which pairs share large blocks. The teacher should then read those parts before taking any decision, because common phrases can also match.

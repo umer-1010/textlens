@@ -1,0 +1,8 @@
+customtkinter
+pillow
+pypdf
+python-docx
+python-pptx
+reportlab
+matplotlib
+openpyxl

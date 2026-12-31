@@ -1,0 +1,4 @@
+My answer for last semester was about searching inside editors.
+When a user presses find, the editor has to search the whole file very quickly.
+The loop is simple to remember: check the window move the window check the window move the window check the window move the window until the end.
+Good editors prefer the Boyer Moore method because English text has a large alphabet.
